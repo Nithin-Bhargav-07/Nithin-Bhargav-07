@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 226" role="img" aria-labelledby="title desc">
+<title id="title">Technical skills</title><desc id="desc">Programming, AI, backend, infrastructure and development tools.</desc>
+<rect x="1" y="1" width="898" height="224" rx="5" fill="#11192b" stroke="#f9cc52" stroke-width="2"/>
+<rect x="3" y="3" width="894" height="35" fill="#1b2943"/>
+<g font-family="ui-monospace,Consolas,monospace">
+<text x="20" y="25" fill="#f9cc52" font-size="11" font-weight="700" letter-spacing="1.4">■  SYSTEM INVENTORY / TECHNICAL SKILLS</text>
+<text x="878" y="25" text-anchor="end" fill="#99aec5" font-size="9" letter-spacing="1">NITHIN-BHARGAV-07</text>
+<g font-size="10" fill="#6ee1be" font-weight="700" letter-spacing="1"><text x="24" y="70">PROGRAMMING</text><text x="24" y="101">AI / LLM</text><text x="24" y="132">BACKEND / DATA</text><text x="24" y="163">CLOUD / TOOLS</text><text x="24" y="194">TESTING</text></g>
+<g font-size="13" fill="#edf4fa"><text x="190" y="70">Python  ·  Java  ·  JavaScript  ·  SQL</text><text x="190" y="101">LangGraph  ·  RAG  ·  LLM APIs  ·  pgvector</text><text x="190" y="132">FastAPI  ·  Node.js  ·  PostgreSQL  ·  MongoDB</text><text x="190" y="163">Docker  ·  AWS  ·  Linux  ·  Git  ·  React</text><text x="190" y="194">pytest  ·  JUnit</text></g>
+</g></svg>
