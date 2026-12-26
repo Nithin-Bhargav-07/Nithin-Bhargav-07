@@ -1,47 +1,35 @@
 <div align="center">
-  <img src="assets/orbit.gif" alt="An animated illustration of planets orbiting in a star field" width="520" />
+  <img src="assets/hero.svg" alt="Nithin Bhargav G, AI applications, backend and cloud; public GitHub activity." />
 </div>
 
-# Nithin Bhargav G
+## Selected missions
 
-**AI applications · Backend development · Cloud**  
-Chennai, India  /  B.E. Computer Science & Engineering, 2027
-
-I build software that brings together AI workflows, backend systems and practical problem-solving. I'm interested in how systems can use evidence, handle uncertainty and remain understandable to the people relying on them.
-
-[Portfolio](https://tabuladev.xyz) &nbsp; / &nbsp; [LinkedIn](https://www.linkedin.com/in/nithin-bhargav-g/) &nbsp; / &nbsp; [Email](mailto:gaddamnithinbhargav@gmail.com)
-
----
-
-### 01 / Selected work
-
-**[ProofCritic](https://github.com/Nithin-Bhargav-07/ProofCritic)**  
-A research paper statistical auditor that uses deterministic checks to identify inconsistencies and link findings to manuscript text. A constrained agent layer interprets the evidence.  
+**[01 / ProofCritic](https://github.com/Nithin-Bhargav-07/ProofCritic)** — Research paper statistical auditor. Deterministic checks identify inconsistencies; a constrained agent layer interprets evidence.  
 `Node.js` · `SQLite` · `LLM APIs`
 
-**[AEGIS](https://github.com/Nithin-Bhargav-07/AEGIS-Risk-Controlled-Remediation-for-Cloud-Native-Systems)**  
-An evidence-aware incident diagnosis prototype exploring multi-agent workflows, retrieval and risk controls. Evaluated with synthetic incident scenarios; not tested against a real Kubernetes cluster.  
-`Python` · `FastAPI` · `LangGraph` · `PostgreSQL` · `pgvector`
+**[02 / AEGIS](https://github.com/Nithin-Bhargav-07/AEGIS-Risk-Controlled-Remediation-for-Cloud-Native-Systems)** — Evidence-aware incident diagnosis prototype using synthetic scenarios; not tested against a real Kubernetes cluster.  
+`Python` · `FastAPI` · `LangGraph` · `PostgreSQL`
 
-**[Money Manager](https://github.com/Nithin-Bhargav-07/Money-Manager-MERN-Tailwind-)**  
-A full-stack finance application with separate personal and office ledgers, authentication, dashboards and CSV/PDF exports.  
+**[03 / Money Manager](https://github.com/Nithin-Bhargav-07/Money-Manager-MERN-Tailwind-)** — Personal and office finance management with separate ledgers, dashboards and exports.  
 `MongoDB` · `Express` · `React` · `Node.js`
 
-[Explore all repositories →](https://github.com/Nithin-Bhargav-07?tab=repositories)
+**[04 / Callqueue](https://github.com/Nithin-Bhargav-07/Callqueue)** — Call management workflow with AI-assisted suggestions, human review and manual fallback.  
+`Python` · `FastAPI` · `PostgreSQL` · `React`
 
----
+## Contribution defender
 
-### 02 / Tools & interests
+![Animated autopilot flying over a visualization of GitHub contributions](assets/contributions.svg)
 
-**Languages**  Python · Java · JavaScript · SQL  
-**AI & data**  LangGraph · RAG · LLM APIs · pgvector  
-**Backend & databases**  FastAPI · Node.js · Express · PostgreSQL · MongoDB · SQLite  
-**Cloud & tools**  AWS · Docker · Git · GitHub · React
+[**PLAY THE SPACE SHOOTER**](https://nithin-bhargav-07.github.io/Nithin-Bhargav-07/) &nbsp; / &nbsp; [All repositories](https://github.com/Nithin-Bhargav-07?tab=repositories)
 
----
+## System inventory
 
-### 03 / Beyond the code
+**Languages** Python · Java · JavaScript · SQL  
+**AI & data** LangGraph · RAG · LLM APIs · pgvector  
+**Backend** FastAPI · Node.js · Express · PostgreSQL · MongoDB  
+**Tools** Docker · AWS · Git · React
 
-Finalist at Opsium, FedEx Tricolor Challenge at Shaastra; top 12 finalist at the Enable Accessibility Ideathon. Microsoft Certified: Azure AI Apps and Agents Developer Associate; ServiceNow CSA and CAD.
+## Coordinates
 
-<sub>Chennai, India &nbsp; / &nbsp; Always learning.</sub>
+[Portfolio](https://tabuladev.xyz) / [LinkedIn](https://www.linkedin.com/in/nithin-bhargav-g/) / [Email](mailto:gaddamnithinbhargav@gmail.com)  
+B.E. Computer Science & Engineering · Chennai · 2027
