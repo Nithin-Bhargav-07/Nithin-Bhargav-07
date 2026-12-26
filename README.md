@@ -31,12 +31,12 @@
 
 <sub>The contribution arena is an automatic replay. A GitHub Actions workflow refreshes the visual daily.</sub>
 
----
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/skills-section-dark.svg"><img src="./assets/skills-section-light.svg" alt="Sector 03: Technical skills" width="100%"></picture>
+</p>
 
-**STACK** &nbsp; Python · Java · SQL · LangGraph · FastAPI · PostgreSQL · React · Docker · AWS
-
-**ABOUT** &nbsp; B.E. Computer Science and Engineering, R.M.K. Engineering College · Chennai · 2027
-
-[Portfolio](https://tabuladev.xyz) &nbsp; / &nbsp; [LinkedIn](https://www.linkedin.com/in/nithin-bhargav-g/) &nbsp; / &nbsp; [Email](mailto:gaddamnithinbhargav@gmail.com)
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/skills-panel-dark.svg"><img src="./assets/skills-panel-light.svg" alt="Technical skills: Python, Java, JavaScript, SQL, LangGraph, RAG, multi-agent systems, LLM APIs, FastAPI, Node.js, Express.js, REST APIs, PostgreSQL, SQLite, MongoDB, pgvector, AWS, Docker, Kubernetes, Linux, PowerShell, pytest, JUnit, Git, GitHub, Postman, VS Code, React, HTML and CSS." width="100%"></picture>
+</p>
 
 <sub>Profile visual system adapted from [moli-vvw](https://github.com/moli-vvw/moli-vvw), based on [GitSkins](https://github.com/Furina-he/gitskins). Contribution arena powered by [Contriboom](https://github.com/ststyin/Contriboom).</sub>
