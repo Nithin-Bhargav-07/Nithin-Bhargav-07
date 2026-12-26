@@ -1,11 +1,11 @@
-# Setup
+# Setup and verification
 
-This package is a draft. It does not publish or change your existing profile.
+This is a local draft adapted from the supplied moli-vvw archive. It does not modify your GitHub profile.
 
-1. Back up the current contents of your GitHub profile repository, `Nithin-Bhargav-07/Nithin-Bhargav-07`. Review its existing files and Pages settings before copying anything.
-2. Copy `README.md`, `index.html`, `generate.py`, `assets/` and `.github/workflows/update-profile.yml` into that repository, preserving paths. `game/` is not needed.
-3. The checked-in SVGs are labelled setup previews. Under Actions, enable workflows if needed and run **Update profile visuals** once. The workflow uses GitHub's built-in token and writes generated files to the repository. It runs daily. If push fails, check Actions workflow permissions and branch protection; do not disable protections without understanding them. The GraphQL API call must succeed before files are changed.
-4. In repository Settings → Pages, choose the appropriate deployment branch and root folder. `index.html` is the playable game. For a profile repository named `Nithin-Bhargav-07`, the expected project-site address is `https://nithin-bhargav-07.github.io/Nithin-Bhargav-07/`; confirm the URL in Pages settings and update the README if needed. Publishing may overwrite an existing user site; review Pages settings first.
-5. Play on desktop and mobile, then review your profile on light and dark themes. The README uses separate real links; the image is an autopilot animation, not an interactive game.
+1. Back up your existing `Nithin-Bhargav-07/Nithin-Bhargav-07` repository. Copy this folder's README.md, assets, images, scripts, and .github directory to the root of the repository. The .github folder is hidden in many file managers. Review existing workflows and branch protections before merging.
+2. The supplied images/contriboom files are explicitly a temporary autopilot preview from a public contribution snapshot dated 26 December 2026. They are not Contriboom's bombing animation. Enable Actions, run `Update contribution arena` manually, and confirm the job commits newly generated `game.svg` and `game-static.svg` to both theme directories. Contriboom produces the actual bombing animation with your own contribution data. It is an automatic replay, not a player-controlled shooter.
+3. The workflow uses third-party `ststyin/Contriboom@v1.0.0` and requests contents:write plus the built-in GitHub token. Review that action and consider pinning it to a verified commit SHA before enabling. Branch protections and workflow write restrictions can prevent publishing. Scheduled refresh occurs at 00:23 UTC / 05:53 IST.
+4. Run `python scripts/build_profile_skin.py` after updating identity or colors in that file; it outputs and validates the theme images. Featured project cards are prebuilt assets; replace them to customize those descriptions.
+5. Validate README in both GitHub theme modes. The generated project cards currently use one dark palette in both modes. Visual previews and GitHub's rendering can differ. Confirm link targets and your own comfort describing each project.
 
-Customize the selected projects and copy in README.md. The game is self-contained and does not send or store scores. The game targets are invented arcade objects, not actual repositories or real contribution data. The animated contribution chart uses real data only after the workflow succeeds.
+The supplied telemetry generator and its workflow were removed: they could display synthetic demo data after API failures. The original source header credits GitSkins/Furina-he and is retained. No independent license for all supplied code was identified in the archive; respect upstream project terms when publishing.

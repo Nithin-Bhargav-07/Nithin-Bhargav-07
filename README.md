@@ -1,35 +1,42 @@
-<div align="center">
-  <img src="assets/hero.svg" alt="Nithin Bhargav G, AI applications, backend and cloud; public GitHub activity." />
-</div>
+<!-- Profile skin adapted from moli-vvw/moli-vvw, based on GitSkins by Furina-he. -->
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg"><img src="./assets/hero-light.svg" alt="Nithin Bhargav G: AI systems, backend, cloud. Chennai; B.E. Computer Science, 2027." width="100%"></picture>
+</p>
 
-## Selected missions
+<p align="center">
+  <a href="https://github.com/Nithin-Bhargav-07?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-profile-dark.svg"><img src="./assets/btn-profile-light.svg" alt="View repositories" height="30"></picture></a>
+  <a href="https://www.linkedin.com/in/nithin-bhargav-g/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-skin-dark.svg"><img src="./assets/btn-skin-light.svg" alt="LinkedIn" height="30"></picture></a>
+  <a href="mailto:gaddamnithinbhargav@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-arena-dark.svg"><img src="./assets/btn-arena-light.svg" alt="Email" height="30"></picture></a>
+</p>
 
-**[01 / ProofCritic](https://github.com/Nithin-Bhargav-07/ProofCritic)** — Research paper statistical auditor. Deterministic checks identify inconsistencies; a constrained agent layer interprets evidence.  
-`Node.js` · `SQLite` · `LLM APIs`
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/sec-live-dark.svg"><img src="./assets/sec-live-light.svg" alt="Selected projects" width="100%"></picture>
+</p>
 
-**[02 / AEGIS](https://github.com/Nithin-Bhargav-07/AEGIS-Risk-Controlled-Remediation-for-Cloud-Native-Systems)** — Evidence-aware incident diagnosis prototype using synthetic scenarios; not tested against a real Kubernetes cluster.  
-`Python` · `FastAPI` · `LangGraph` · `PostgreSQL`
+<table><tr>
+<td width="50%"><a href="https://github.com/Nithin-Bhargav-07/ProofCritic"><img src="./assets/project-01.svg" alt="ProofCritic: statistical auditing for research papers"></a></td>
+<td width="50%"><a href="https://github.com/Nithin-Bhargav-07/AEGIS-Risk-Controlled-Remediation-for-Cloud-Native-Systems"><img src="./assets/project-02.svg" alt="AEGIS: incident diagnosis prototype using synthetic scenarios"></a></td>
+</tr><tr>
+<td width="50%"><a href="https://github.com/Nithin-Bhargav-07/Money-Manager-MERN-Tailwind-"><img src="./assets/project-03.svg" alt="Money Manager: personal and office finance application"></a></td>
+<td width="50%"><a href="https://github.com/Nithin-Bhargav-07/Callqueue"><img src="./assets/project-04.svg" alt="Callqueue: AI-assisted call management"></a></td>
+</tr></table>
 
-**[03 / Money Manager](https://github.com/Nithin-Bhargav-07/Money-Manager-MERN-Tailwind-)** — Personal and office finance management with separate ledgers, dashboards and exports.  
-`MongoDB` · `Express` · `React` · `Node.js`
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/sec-arena-dark.svg"><img src="./assets/sec-arena-light.svg" alt="Contribution arena" width="100%"></picture>
+</p>
 
-**[04 / Callqueue](https://github.com/Nithin-Bhargav-07/Callqueue)** — Call management workflow with AI-assisted suggestions, human review and manual fallback.  
-`Python` · `FastAPI` · `PostgreSQL` · `React`
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./images/contriboom/dark/game.svg"><img src="./images/contriboom/light/game.svg" alt="Animated visualization of GitHub contribution activity" width="100%"></picture>
+</p>
 
-## Contribution defender
+<sub>The contribution arena is an automatic replay. A GitHub Actions workflow refreshes the visual daily.</sub>
 
-![Animated autopilot flying over a visualization of GitHub contributions](assets/contributions.svg)
+---
 
-[**PLAY THE SPACE SHOOTER**](https://nithin-bhargav-07.github.io/Nithin-Bhargav-07/) &nbsp; / &nbsp; [All repositories](https://github.com/Nithin-Bhargav-07?tab=repositories)
+**STACK** &nbsp; Python · Java · SQL · LangGraph · FastAPI · PostgreSQL · React · Docker · AWS
 
-## System inventory
+**ABOUT** &nbsp; B.E. Computer Science and Engineering, R.M.K. Engineering College · Chennai · 2027
 
-**Languages** Python · Java · JavaScript · SQL  
-**AI & data** LangGraph · RAG · LLM APIs · pgvector  
-**Backend** FastAPI · Node.js · Express · PostgreSQL · MongoDB  
-**Tools** Docker · AWS · Git · React
+[Portfolio](https://tabuladev.xyz) &nbsp; / &nbsp; [LinkedIn](https://www.linkedin.com/in/nithin-bhargav-g/) &nbsp; / &nbsp; [Email](mailto:gaddamnithinbhargav@gmail.com)
 
-## Coordinates
-
-[Portfolio](https://tabuladev.xyz) / [LinkedIn](https://www.linkedin.com/in/nithin-bhargav-g/) / [Email](mailto:gaddamnithinbhargav@gmail.com)  
-B.E. Computer Science & Engineering · Chennai · 2027
+<sub>Profile visual system adapted from [moli-vvw](https://github.com/moli-vvw/moli-vvw), based on [GitSkins](https://github.com/Furina-he/gitskins). Contribution arena powered by [Contriboom](https://github.com/ststyin/Contriboom).</sub>

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="165" height="30" viewBox="0 0 165 30" role="img" aria-label="· VIEW REPOSITORIES">
+  <rect x="0.5" y="0.5" width="164" height="29" fill="#6EE1BE" stroke="#9AB6C4" stroke-width="1"/>
+  <rect x="10" y="12" width="5" height="5" fill="#0B111D"/>
+  <text x="22" y="19" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="10.5" font-weight="700" fill="#0B111D">· VIEW REPOSITORIES</text>
+</svg>
