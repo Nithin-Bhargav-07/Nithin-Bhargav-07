@@ -29,8 +29,6 @@
   <picture><source media="(prefers-color-scheme: dark)" srcset="./images/contriboom/dark/game.svg"><img src="./images/contriboom/light/game.svg" alt="Animated visualization of GitHub contribution activity" width="100%"></picture>
 </p>
 
-<sub>The contribution arena is an automatic replay. A GitHub Actions workflow refreshes the visual daily.</sub>
-
 <p align="center">
   <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/skills-section-dark.svg"><img src="./assets/skills-section-light.svg" alt="Sector 03: Technical skills" width="100%"></picture>
 </p>
@@ -39,4 +37,4 @@
   <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/skills-panel-dark.svg"><img src="./assets/skills-panel-light.svg" alt="Technical skills: Python, Java, JavaScript, SQL, LangGraph, RAG, multi-agent systems, LLM APIs, FastAPI, Node.js, Express.js, REST APIs, PostgreSQL, SQLite, MongoDB, pgvector, AWS, Docker, Kubernetes, Linux, PowerShell, pytest, JUnit, Git, GitHub, Postman, VS Code, React, HTML and CSS." width="100%"></picture>
 </p>
 
-<sub>Profile visual system adapted from [moli-vvw](https://github.com/moli-vvw/moli-vvw), based on [GitSkins](https://github.com/Furina-he/gitskins). Contribution arena powered by [Contriboom](https://github.com/ststyin/Contriboom).</sub>
+<sub>based on [GitSkins](https://github.com/Furina-he/gitskins). Contribution arena powered by [Contriboom](https://github.com/ststyin/Contriboom).</sub>
