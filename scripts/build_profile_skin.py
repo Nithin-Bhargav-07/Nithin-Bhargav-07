@@ -32,14 +32,14 @@ IDENTITY = {
     "kicker": "AI SYSTEMS  /  BACKEND  /  CLOUD",
     "name": "Nithin Bhargav G",
     "name_seal": "",
-    "tagline": "Building software that reduces uncertainty, not just errors.",
-    "status": "CHENNAI, INDIA  /  B.E. COMPUTER SCIENCE  /  2027",
-    "seal_label": "ORBIT / 07",
+    "tagline": "Exploring AI, automation, and the systems that connect them.",
+    "status": "CHENNAI, INDIA  /  AI APPLICATIONS  /  BACKEND SYSTEMS",
+    "seal_label": "NBG / 07",
     "metrics": [
         ("accent", "AI", "EXPLORING", "Agents and RAG"),
         ("secondary", "PYTHON", "BUILDING", "APIs and automation"),
         ("tertiary", "CLOUD", "LEARNING", "Systems and tools"),
-        ("highlight", "2027", "GRADUATION", "R.M.K. Engineering"),
+        ("highlight", "BUILD", "INTERESTS", "Reliable software"),
     ],
 }
 

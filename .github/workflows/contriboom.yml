@@ -32,8 +32,7 @@ jobs:
           github-token: ${{ secrets.GITHUB_TOKEN }}
           output-dir: images/contriboom/light
           theme: light
-          mode: preview
-          max-bombs: "6"
+          mode: clear
           block-damage: fade
           range-mode: previous-week
           range: "4"
@@ -48,8 +47,7 @@ jobs:
           github-token: ${{ secrets.GITHUB_TOKEN }}
           output-dir: images/contriboom/dark
           theme: ocean
-          mode: preview
-          max-bombs: "6"
+          mode: clear
           block-damage: fade
           range-mode: previous-week
           range: "4"
