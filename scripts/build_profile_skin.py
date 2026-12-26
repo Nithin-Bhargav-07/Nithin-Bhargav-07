@@ -34,7 +34,7 @@ IDENTITY = {
     "name_seal": "",
     "tagline": "Building software that reduces uncertainty, not just errors.",
     "status": "CHENNAI, INDIA  /  B.E. COMPUTER SCIENCE  /  2027",
-    "seal_label": "NBG / 07",
+    "seal_label": "ORBIT / 07",
     "metrics": [
         ("accent", "AI", "EXPLORING", "Agents and RAG"),
         ("secondary", "PYTHON", "BUILDING", "APIs and automation"),
@@ -94,20 +94,19 @@ def scroll_frame(w: int, h: int, p: dict[str, str], fill_key: str = "bg") -> str
 
 
 def carved_seal(x: int, y: int, size: int, p: dict[str, str]) -> str:
-    """Geometric carved cinnabar square seal stamp (100% font-independent vector strokes)."""
-    inner = size - 8
-    mid = x + size // 2
-    my = y + size // 2
+    """Original orbital network symbol with a central agent and three nodes."""
+    cx, cy = x + size / 2, y + size / 2
     return (
         f'<g aria-hidden="true">'
-        f'<rect x="{x}" y="{y}" width="{size}" height="{size}" rx="2" fill="{p["accent"]}"/>'
-        f'<rect x="{x + 4}" y="{y + 4}" width="{inner}" height="{inner}" fill="none" stroke="{p["accentFg"]}" stroke-width="1.3"/>'
-        f'<line x1="{mid}" y1="{y + 7}" x2="{mid}" y2="{y + size - 7}" stroke="{p["accentFg"]}" stroke-width="1.6"/>'
-        f'<line x1="{x + 8}" y1="{my}" x2="{x + size - 8}" y2="{my}" stroke="{p["accentFg"]}" stroke-width="1.5"/>'
-        f'<path d="M {x + 10} {y + 11} H {mid - 3} V {my - 4} H {x + 10}" fill="none" stroke="{p["accentFg"]}" stroke-width="1.4"/>'
-        f'<path d="M {mid + 4} {y + 11} H {x + size - 10} V {y + size - 11} H {mid + 4}" fill="none" stroke="{p["accentFg"]}" stroke-width="1.4"/>'
-        f'<line x1="{x + 10}" y1="{y + size - 11}" x2="{mid - 3}" y2="{y + size - 11}" stroke="{p["accentFg"]}" stroke-width="1.5"/>'
-        f"</g>"
+        f'<circle cx="{cx}" cy="{cy}" r="{size * .42}" fill="none" stroke="{p["borderSoft"]}" stroke-width="1"/>'
+        f'<ellipse cx="{cx}" cy="{cy}" rx="{size * .40}" ry="{size * .18}" fill="none" stroke="{p["accent"]}" stroke-width="1.2" transform="rotate(-35 {cx} {cy})"/>'
+        f'<line x1="{cx}" y1="{cy}" x2="{cx - size * .25}" y2="{cy + size * .19}" stroke="{p["accent"]}" stroke-opacity=".55"/>'
+        f'<line x1="{cx}" y1="{cy}" x2="{cx + size * .25}" y2="{cy - size * .19}" stroke="{p["accent"]}" stroke-opacity=".55"/>'
+        f'<rect x="{cx - 4}" y="{cy - 4}" width="8" height="8" fill="{p["accent"]}" transform="rotate(45 {cx} {cy})"/>'
+        f'<circle cx="{cx - size * .25}" cy="{cy + size * .19}" r="2.5" fill="{p["accent"]}"/>'
+        f'<circle cx="{cx + size * .25}" cy="{cy - size * .19}" r="2.5" fill="{p["accent"]}"/>'
+        f'<circle cx="{cx + size * .32}" cy="{cy + size * .15}" r="1.8" fill="{p["muted"]}"/>'
+        f'</g>'
     )
 
 
@@ -159,7 +158,7 @@ def build_hero(mode: str, p: dict[str, str], ident: dict) -> str:
   <text x="28" y="160" font-family="{FONT_SERIF}" font-size="15.5" font-style="italic" fill="{p["sub"]}">{escape(ident["tagline"])}</text>
   <text x="28" y="190" font-family="{FONT_MONO}" font-size="10.5" fill="{p["muted"]}">{escape(ident["status"])}</text>
 
-  <!-- Carved Cinnabar Seal Stamp & Vertical Bookbinding Rule -->
+  <!-- Orbital network mark -->
   <line x1="736.5" y1="62" x2="736.5" y2="148" stroke="{p["borderSoft"]}" stroke-width="1"/>
   {seal}
   <text x="779" y="124" text-anchor="middle" font-family="{FONT_MONO}" font-size="8.5" letter-spacing="1" fill="{p["accent"]}">{escape(ident["seal_label"])}</text>

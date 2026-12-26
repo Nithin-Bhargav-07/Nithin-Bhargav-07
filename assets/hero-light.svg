@@ -26,10 +26,10 @@
   <text x="28" y="160" font-family="'Newsreader',Georgia,'Times New Roman','Songti SC','SimSun','Noto Serif CJK SC',serif" font-size="15.5" font-style="italic" fill="#34485E">Building software that reduces uncertainty, not just errors.</text>
   <text x="28" y="190" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="10.5" fill="#847B70">CHENNAI, INDIA  /  B.E. COMPUTER SCIENCE  /  2027</text>
 
-  <!-- Carved Cinnabar Seal Stamp & Vertical Bookbinding Rule -->
+  <!-- Orbital network mark -->
   <line x1="736.5" y1="62" x2="736.5" y2="148" stroke="#DED5C5" stroke-width="1"/>
-  <g aria-hidden="true"><rect x="756" y="62" width="46" height="46" rx="2" fill="#27736E"/><rect x="760" y="66" width="38" height="38" fill="none" stroke="#FFFFFF" stroke-width="1.3"/><line x1="779" y1="69" x2="779" y2="101" stroke="#FFFFFF" stroke-width="1.6"/><line x1="764" y1="85" x2="794" y2="85" stroke="#FFFFFF" stroke-width="1.5"/><path d="M 766 73 H 776 V 81 H 766" fill="none" stroke="#FFFFFF" stroke-width="1.4"/><path d="M 783 73 H 792 V 97 H 783" fill="none" stroke="#FFFFFF" stroke-width="1.4"/><line x1="766" y1="97" x2="776" y2="97" stroke="#FFFFFF" stroke-width="1.5"/></g>
-  <text x="779" y="124" text-anchor="middle" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="8.5" letter-spacing="1" fill="#27736E">NBG / 07</text>
+  <g aria-hidden="true"><circle cx="779.0" cy="85.0" r="19.32" fill="none" stroke="#DED5C5" stroke-width="1"/><ellipse cx="779.0" cy="85.0" rx="18.400000000000002" ry="8.28" fill="none" stroke="#27736E" stroke-width="1.2" transform="rotate(-35 779.0 85.0)"/><line x1="779.0" y1="85.0" x2="767.5" y2="93.74" stroke="#27736E" stroke-opacity=".55"/><line x1="779.0" y1="85.0" x2="790.5" y2="76.26" stroke="#27736E" stroke-opacity=".55"/><rect x="775.0" y="81.0" width="8" height="8" fill="#27736E" transform="rotate(45 779.0 85.0)"/><circle cx="767.5" cy="93.74" r="2.5" fill="#27736E"/><circle cx="790.5" cy="76.26" r="2.5" fill="#27736E"/><circle cx="793.72" cy="91.9" r="1.8" fill="#847B70"/></g>
+  <text x="779" y="124" text-anchor="middle" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="8.5" letter-spacing="1" fill="#27736E">ORBIT / 07</text>
 
   <!-- Bottom Colophon Rail -->
   <line x1="22" y1="222.5" x2="824" y2="222.5" stroke="#2B2622" stroke-opacity="0.65" stroke-width="0.9"/>
